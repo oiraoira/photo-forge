@@ -186,7 +186,8 @@ def main(args: argparse.Namespace) -> None:
         print("No copying done")
 
 
-if __name__ == "__main__":
+def cli():
+    """Run command line interface."""
     # argparse
     aparser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
@@ -196,12 +197,6 @@ if __name__ == "__main__":
         "--verbose",
         default="INFO",
         choices=["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"],
-    )
-    aparser.add_argument(
-        "--dry-run",
-        default=False,
-        action="store_true",
-        help="Show actions without executing",
     )
     aparser.add_argument("source", help="Location of the top directory with files")
     aparser.add_argument(
@@ -223,3 +218,6 @@ if __name__ == "__main__":
     except Exception as err:
         LOG.exception(err)
         sys.exit(1)
+
+if __name__ == "__main__":
+    cli()
