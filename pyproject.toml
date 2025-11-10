@@ -10,7 +10,7 @@ dependencies = [
 ]
 
 [project.scripts]
-photo-forge = "photo_forge:main"
+mdcopy = "photo_forge.mdcopy:cli"
 
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
