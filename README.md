@@ -35,12 +35,15 @@ copies only the missing files.
 ### Example
 
 ```bash
-uv run python mdcopy.py /media/sdcard ~/Pictures/2025
+uv run mdcopy /media/sdcard ~/Pictures/2025
 ```
 
 ### Screenshot
 
 ![mdcopy screenshot](mdcopy_screenshot.png)
+
+Green = total files for that date.
+Red = existing files in destination + new files to copy.
 
 ---
 
