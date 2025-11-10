@@ -21,7 +21,7 @@ uv sync
 Run tools with:
 
 ```bash
-uv run python mdcopy.py <source> <destination>
+uv run mdcopy <source> <destination>
 ```
 
 ---
