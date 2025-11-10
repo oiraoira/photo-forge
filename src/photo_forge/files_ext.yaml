@@ -1,0 +1,113 @@
+raw_extensions_by_manufacturer:
+  Canon:
+    extensions: [".CRW", ".CR2", ".CR3"]
+    notes:
+      - CRW was the earliest Canon RAW format (CIFF-based).
+      - CR2 became the dominant format for DSLRs for many years.
+      - CR3 is Canon’s modern RAW based on an updated file container.
+
+  Nikon:
+    extensions: [".NEF", ".NRW"]
+    notes:
+      - NEF is Nikon’s main RAW format for both DSLRs and Z-series.
+      - NRW appears on some compact and bridge models; more compressed.
+
+  Sony:
+    extensions: [".ARW", ".SRF", ".SR2"]
+    notes:
+      - ARW is the modern Alpha-series RAW format.
+      - SRF and SR2 are legacy formats from early Sony/Minolta lineage.
+
+  Fujifilm:
+    extensions: [".RAF"]
+    notes:
+      - Used across X-series and GFX (medium format) cameras.
+      - Can embed different sensor patterns (X-Trans, Bayer).
+
+  Panasonic:
+    extensions: [".RW2"]
+    notes:
+      - Standard on Lumix cameras (MFT and full-frame S-series).
+
+  Olympus_OM_System:
+    extensions: [".ORF"]
+    notes:
+      - Shared across Olympus and modern OM System bodies.
+      - Supports multiple compression variants.
+
+  Pentax_Ricoh:
+    extensions: [".PEF", ".PTX", ".DNG"]
+    notes:
+      - PEF is the traditional RAW format for Pentax DSLRs.
+      - Some models natively output DNG.
+      - PTX is associated with older medium-format workflows.
+
+  Leica:
+    extensions: [".RWL", ".DNG"]
+    notes:
+      - RWL is Leica’s proprietary RAW container.
+      - Many Leica models output standard DNG natively.
+
+  Hasselblad:
+    extensions: [".3FR", ".FFF"]
+    notes:
+      - 3FR is the capture-format used by many Hasselblad bodies.
+      - FFF is Hasselblad's archival/processing container based on 3FR.
+
+  Phase_One:
+    extensions: [".IIQ", ".EIP", ".CAP"]
+    notes:
+      - IIQ is the main RAW from Phase One backs.
+      - EIP and CAP appear in older Capture One workflows.
+
+  Sigma:
+    extensions: [".X3F"]
+    notes:
+      - RAW from Foveon-sensor cameras.
+      - Holds multiple layers of sensor information.
+
+  Samsung:
+    extensions: [".SRW"]
+    notes:
+      - Used in NX-series mirrorless cameras.
+
+  GoPro:
+    extensions: [".GPR"]
+    notes:
+      - A DNG-based container with GoPro metadata and compression.
+
+  Konica_Minolta:
+    extensions: [".MRW"]
+    notes:
+      - Pre-Sony-acquisition RAW format.
+
+  Kodak:
+    extensions: [".DCR", ".K25", ".KDC"]
+    notes:
+      - Early digital-camera RAW formats from Kodak’s DSLR/compact era.
+
+  Leaf:
+    extensions: [".MOS"]
+    notes:
+      - Medium-format digital back RAW format.
+
+  Epson:
+    extensions: [".ERF"]
+    notes:
+      - RAW format for older Epson-branded digital cameras.
+
+  Minolta_Agfa:
+    extensions: [".MDC"]
+    notes:
+      - Appears in early Minolta/Agfa digital models.
+
+  Adobe_DNG_standard:
+    extensions: [".DNG"]
+    notes:
+      - Open RAW specification adopted widely by manufacturers and apps.
+      - Can be native output or converted from proprietary RAW.
+
+  Apple_ProRAW:
+    extensions: [".DNG"]
+    notes:
+      - Variant of DNG that blends RAW sensor data with computational photography inputs.
